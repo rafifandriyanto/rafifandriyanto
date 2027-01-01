@@ -33,8 +33,8 @@ I also **vibe-code mobile apps** with **Flutter** and **Kotlin** — prompt-driv
 | **Mobile Development · Vibe Coding** |
 | :---: |
 | <sub>Prompt-driven mobile experiments — prototyped with AI, tuned by hand, shipped with tests.</sub> |
-| <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,dart" alt="Flutter, Kotlin, Android Studio, Dart" /> |
-| <sub>Flutter · Kotlin · Android Studio · Dart</sub> |
+| <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio" alt="Flutter, Kotlin, Android Studio" /> |
+| <sub>Flutter · Kotlin · Android Studio</sub> |
 
 ## Activity
 

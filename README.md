@@ -67,15 +67,11 @@ I build mobile and web apps — native Android with **Kotlin**, cross-platform a
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafifandriyanto&theme=github" alt="Profile Details" />
 </picture>
 
-<!--
-Opsional — aktifkan snake animation setelah workflow di LANGKAH.md dijalankan:
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/output/github-snake.svg" />
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/output/github-snake.svg" />
 </picture>
--->
 </div>
 
 ## 🚀 Featured Projects

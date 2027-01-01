@@ -11,45 +11,58 @@
 <a href="https://github.com/rafifandriyanto">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<!-- Tambahkan link lain di sini, contoh:
-<a href="https://www.linkedin.com/in/USERNAME/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:EMAIL_KAMU">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
--->
+<img src="https://img.shields.io/badge/Web%20Developer-1F6FEB?style=flat-square" alt="Web Developer" />
+<img src="https://img.shields.io/badge/Vibe%20Coding-8B5CF6?style=flat-square" alt="Vibe Coding" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm a **Web Developer** who enjoys turning ideas into fast, clean, and human-friendly web experiences. I work across the stack — crafting responsive interfaces with **React, Next.js, and Vue**, and building solid backends with **Laravel, PHP, and Node.js**.
+I'm **Rafif Andriyanto**, a **Web Developer** who builds fast, clean, human-friendly web experiences. I enjoy working across the stack — crafting responsive interfaces with **React**, **Laravel**, and **Tailwind CSS**, and exploring backends with **Node.js**, **PHP**, and **Go**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,laravel,php,nodejs,mysql,git,github&perline=12" alt="Web Tech Stack" />
-</p>
+On the side, I **vibe-code mobile apps** with **Flutter** and **Kotlin** — prompt-driven prototyping refined by hand and shipped as working Android apps.
 
-| **Frontend** | **Backend** | **Motion & UI** |
+## Tech Stack
+
+| **Languages** | **Framework & Runtime** |
+| :---: | :---: |
+| <sub>Logic and code foundations — sharpened through real projects.</sub> | <sub>Frameworks and runtimes for building structured, interactive websites.</sub> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,php,java,go" alt="HTML5, CSS3, JavaScript, PHP, Java, Go" /> | <img src="https://skillicons.dev/icons?i=react,laravel,nodejs" alt="React, Laravel, Node.js" /> |
+| <sub>HTML5 · CSS3 · JavaScript · PHP · Java · Go</sub> | <sub>React · Laravel · Node.js</sub> |
+
+| **Currently Learning** | **Design & Styling** |
+| :---: | :---: |
+| <sub>Modern backend and database tech I'm actively exploring on my own.</sub> | <sub>Tools for wireframing, prototyping, and shaping visual style.</sub> |
+| <img src="https://skillicons.dev/icons?i=express,mongodb,postgres" alt="Express.js, MongoDB, PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,figma" alt="Tailwind CSS, Bootstrap, Figma" /> |
+| <sub>Express.js · MongoDB · PostgreSQL</sub> | <sub>Tailwind CSS · Bootstrap · Figma</sub> |
+
+| **Mobile Development · Vibe Coding** |
+| :---: |
+| <sub>Prompt-driven mobile experiments — prototyped with AI, tuned by hand, shipped with tests.</sub> |
+| <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,dart" alt="Flutter, Kotlin, Android Studio, Dart" /> |
+| <sub>Flutter · Kotlin · Android Studio · Dart</sub> |
+
+## Featured Projects
+
+### Web
+
+| <a href="https://github.com/rafifandriyanto/welling-landing-page"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/welling.jpg" alt="Welling landing page" width="100%" /></a> | <a href="https://github.com/rafifandriyanto/tugas-Laravel-InertiaJS"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/larapost.jpg" alt="LaraPost article platform" width="100%" /></a> |
+| :---: | :---: |
+| **Welling**<br><sub>Data-driven health landing page rebuilt from a motion reel — scroll-driven choreography and kinetic variable type.</sub><br><br><code>Next.js 15</code> <code>TypeScript</code> <code>GSAP</code> · <a href="https://weilling.netlify.app/"><b>Live ↗</b></a> | **LaraPost**<br><sub>Article publishing platform with a public feed, search, auth, and full CRUD.</sub><br><br><code>Laravel 12</code> <code>Vue 3</code> <code>Inertia.js</code> <code>MySQL</code> |
+
+| <a href="https://github.com/rafifandriyanto/belajar-ais"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/ais.jpg" alt="AIS VTS Console dashboard" width="100%" /></a> | <a href="https://github.com/rafifandriyanto/Landing-Page-Sneakers"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/stepup.jpg" alt="StepUp sneaker store landing page" width="100%" /></a> |
+| :---: | :---: |
+| **Belajar AIS**<br><sub>Real-time AIS vessel-tracking console for Tanjung Perak and Madura Strait, with live positions and history playback.</sub><br><br><code>JavaScript</code> <code>Leaflet</code> <code>Socket.io</code> <code>MongoDB</code> <code>PostgreSQL</code> | **StepUp**<br><sub>Sneaker store landing page with a localStorage cart, size-picker modal, and WhatsApp checkout.</sub><br><br><code>PHP</code> <code>Bootstrap 5</code> <code>AOS</code> · <a href="https://rafifandriyanto.github.io/Landing-Page-Sneakers/"><b>Live ↗</b></a> |
+
+### Mobile · Vibe Coding
+
+| <a href="https://github.com/rafifandriyanto/Cream-Task"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/creamtask.jpg" alt="CreamTask Android app" width="100%" /></a> | <a href="https://github.com/rafifandriyanto/harmoni-eq"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/harmoni.jpg" alt="Harmoni EQ Android app" width="100%" /></a> | <a href="https://github.com/rafifandriyanto/jelajah-jatim"><img src="https://raw.githubusercontent.com/rafifandriyanto/rafifandriyanto/main/assets/projects/jelajah.jpg" alt="Jelajah Jatim Android app" width="100%" /></a> |
 | :---: | :---: | :---: |
-| React · Next.js · Vue | Laravel · PHP · Node.js | GSAP · Tailwind CSS |
-| TypeScript · JavaScript | MySQL · REST API | Responsive, clean UX |
+| **CreamTask**<br><sub>Offline-first to-do app that turns natural-language notes into scheduled tasks.</sub><br><br><code>Flutter</code> <code>Dart</code> | **Harmoni EQ**<br><sub>20-band stereo Android equalizer with AutoEQ, presets, and 76 passing tests.</sub><br><br><code>Kotlin</code> <code>Jetpack Compose</code> | **Jelajah Jatim**<br><sub>East Java travel companion with destination guides, offline vault, and Gemini recommendations.</sub><br><br><code>Kotlin</code> <code>Jetpack Compose</code> <code>Gemini API</code> |
 
-## 📊 Languages
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=6&hide=kotlin,dart,swift,objective-c,blade&theme=dark_github" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=6&hide=kotlin,dart,swift,objective-c,blade&theme=light_github" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=6&hide=kotlin,dart,swift,objective-c,blade&theme=light_github" alt="Top languages across my web repositories" />
-  </picture>
-</p>
-
-<p align="center"><sub>Top languages across my web repositories</sub></p>
-
-### Contribution Graph
+## Activity
 
 <p align="center">
   <picture>
@@ -59,31 +72,23 @@ I'm a **Web Developer** who enjoys turning ideas into fast, clean, and human-fri
   </picture>
 </p>
 
-## 🚀 Featured Projects
-
-### Web
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Welling Landing Page**](https://github.com/rafifandriyanto/welling-landing-page) | Health-platform landing page rebuilt from a motion reel, with scroll-driven animation and kinetic variable-font typography. | `Next.js 15` `TypeScript` `GSAP` |
-| [**LaraPost**](https://github.com/rafifandriyanto/tugas-Laravel-InertiaJS) | CRUD article app built with Laravel 12, Inertia.js, Vue 3, Breeze, and Tailwind CSS. | `Laravel` `Vue 3` `Inertia.js` `MySQL` |
-| [**Belajar AIS**](https://github.com/rafifandriyanto/belajar-ais) | Automatic Identification System (AIS) ship-tracking simulation for Tanjung Perak & Madura Strait sea lanes. | `JavaScript` `Leaflet.js` |
-| [**StepUp Sneakers**](https://github.com/rafifandriyanto/Landing-Page-Sneakers) | Sneaker landing page with a localStorage cart, size-picker modal, and WhatsApp checkout deep link. | `PHP` `Bootstrap 5` `AOS` |
-
-### Mobile
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**CreamTask**](https://github.com/rafifandriyanto/Cream-Task) | Offline-first Android to-do app — write tasks in everyday language and the date, time, priority, and reminders are filled in automatically. | `Flutter` `Dart` |
-| [**Harmoni EQ**](https://github.com/rafifandriyanto/harmoni-eq) | Stereo 20-band Android equalizer with lossless presets, undo/A-B, and a 49/49 passing test suite. | `Kotlin` |
-| [**Jelajah Jatim**](https://github.com/rafifandriyanto/jelajah-jatim) | Android exploration app built with a prompt-driven workflow and hand-curated design. | `Kotlin` |
+<details>
+<summary><b>More stats & language breakdown</b></summary>
+<br />
 
 <p align="center">
-  <a href="https://github.com/rafifandriyanto?tab=repositories"><b>→ Explore all repositories</b></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=8&theme=dark_github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=8&theme=light_github" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rafifandriyanto&layout=donut&langs_count=8&theme=light_github" alt="Top languages across my repositories" />
+  </picture>
 </p>
+
+</details>
 
 ---
 
 <p align="center">
-  <i>Let's build something great together.</i>
+  <i>Let's build something great together.</i><br />
+  <a href="https://github.com/rafifandriyanto?tab=repositories"><b>Explore all repositories →</b></a>
 </p>

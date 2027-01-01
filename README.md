@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a **Web Developer**. I build web apps with **React**, **Laravel**, and **Tailwind CSS**, and I work with **Node.js**, **PHP**, and **Go** too.
+I'm a **Web Developer**. I build web apps with **React**, **Laravel**, and **Tailwind CSS**, and I work with **Node.js** and **PHP** too.
 
 I also build Android apps with **Flutter** and **Kotlin**. Most of them start as vibe-coded prototypes: prompt first, then fix the code by hand and test it until it works.
 
@@ -21,14 +21,14 @@ I also build Android apps with **Flutter** and **Kotlin**. Most of them start as
 | **Programming Languages** | **Framework & Runtime** |
 | :---: | :---: |
 | <sub>Languages I use for web and Android work.</sub> | <sub>Main tools for building web apps.</sub> |
-| <img src="https://skillicons.dev/icons?i=html,css,js,php,java,go" alt="HTML5, CSS3, JavaScript, PHP, Java, Go" /> | <img src="https://skillicons.dev/icons?i=react,laravel,nodejs" alt="React, Laravel, Node.js" /> |
-| <sub>HTML5 · CSS3 · JavaScript · PHP · Java · Go</sub> | <sub>React · Laravel · Node.js</sub> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,php,java" alt="HTML5, CSS3, JavaScript, PHP, Java" /> | <img src="https://skillicons.dev/icons?i=react,laravel,nodejs" alt="React, Laravel, Node.js" /> |
+| <sub>HTML5 · CSS3 · JavaScript · PHP · Java</sub> | <sub>React · Laravel · Node.js</sub> |
 
 | **Currently Learning** | **Design & Styling** |
 | :---: | :---: |
 | <sub>Backend and database tools I'm still getting comfortable with.</sub> | <sub>Tools I use for UI, layout, and prototypes.</sub> |
-| <img src="https://skillicons.dev/icons?i=express,mongodb,postgres" alt="Express.js, MongoDB, PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,figma" alt="Tailwind CSS, Bootstrap, Figma" /> |
-| <sub>Express.js · MongoDB · PostgreSQL</sub> | <sub>Tailwind CSS · Bootstrap · Figma</sub> |
+| <img src="https://skillicons.dev/icons?i=go,express,mongodb,postgres" alt="Go, Express.js, MongoDB, PostgreSQL" /> | <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,figma" alt="Tailwind CSS, Bootstrap, Figma" /> |
+| <sub>Go · Express.js · MongoDB · PostgreSQL</sub> | <sub>Tailwind CSS · Bootstrap · Figma</sub> |
 
 | **Mobile Development · Vibe Coding** |
 | :---: |
